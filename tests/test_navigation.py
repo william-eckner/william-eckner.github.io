@@ -80,6 +80,7 @@ class NavigationTests(unittest.TestCase):
             href = re.search(r'<link rel="stylesheet" href="([^"]+)"', path.read_text()).group(1)
             archives = {'ptb-archive.html': 'ptb-assets/directory.css',
                         'jila-archive.html': 'jila-assets/profile.css',
+                        'kaufman-group-archive.html': 'jila-assets/profile.css',
                         'ndseg-archive.html': 'ndseg-assets/awardees.css'}
             if path.name in archives:
                 self.assertEqual(href, archives[path.name])
