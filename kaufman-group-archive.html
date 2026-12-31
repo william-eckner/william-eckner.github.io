@@ -4,12 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; form-action 'none'; base-uri 'none'">
   <title>Archived Kaufman Group Members | William J. Eckner</title>
   <link rel="stylesheet" href="jila-assets/profile.css">
   <style>
     #archive-note { background: #efede4; color: #222; font: 16px/1.5 Georgia, serif; padding: 16px 5%; text-align: center; border-bottom: 1px solid #ccc8bb; }
     #archive-note a { color: #0033aa; text-decoration: underline; }
+    body { margin: 0; height: 100vh; height: 100dvh; display: flex; flex-direction: column; }
+    #roster { overflow: auto; flex: 1; }
     #snapshot { display: block; width: 100%; max-width: 1360px; height: auto; margin: auto; }
   </style>
 </head>
@@ -18,7 +20,10 @@
     <strong>Archived 31 December 2026.</strong> This is a copy of the Kaufman Group Members page at JILA.
     Links and controls below are inactive. <a href="https://www.colorado.edu/jila/kaufman-group-members">View the live group page</a>.
   </div>
-  <img id="snapshot" src="jila-assets/kaufman-group.png" width="2040" height="8631"
+  <main id="roster" tabindex="0" aria-label="Archived Kaufman group roster">
+    <img id="snapshot" src="jila-assets/kaufman-group.png" width="2040" height="8631"
        alt="Kaufman Group Members at JILA. William Eckner appears under Kaufman Group Alumni as a graduate student, between Alec Cao and Nikhil Harle.">
+  </main>
+  <script src="jila-assets/roster.js"></script>
 </body>
 </html>
