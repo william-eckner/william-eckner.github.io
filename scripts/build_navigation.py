@@ -48,12 +48,15 @@ def build():
     for node, _ in pages:
         if not (ROOT / node['path']).is_file():
             raise FileNotFoundError(node['path'])
-    for node, ancestors in pages:
+    for node, ancestors in pages + [({'path': 'ptb-archive.html'}, None)]:
         path = ROOT / node['path']
         source = path.read_text()
         stylesheet = f'{relative("style.css", node["path"])}?v={css_version}'
         source = re.sub(r'(<link rel="stylesheet" href=")[^"]+("\s*/?>)',
                         lambda match: match[1] + stylesheet + match[2], source)
+        if ancestors is None:
+            path.write_text(source)
+            continue
         nav = '<nav aria-label="Main navigation">\n' + navigation(
             nodes, node['path'], {a['path'] for a in ancestors}
         ) + '\n</nav>'
