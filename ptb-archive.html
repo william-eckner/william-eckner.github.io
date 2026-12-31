@@ -1,59 +1,147 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; form-action 'none'; base-uri 'none'">
   <title>Archived PTB staff listing | William J. Eckner</title>
-  <link rel="stylesheet" href="style.css?v=38700107633d">
+  <link rel="stylesheet" href="ptb-assets/directory.css">
   <style>
-    .record { max-width: 1105px; margin: auto; }
-    .notice { padding: 0 1em 1em; }
-    .snapshot { background: white; font: 15px/1.45 Arial, sans-serif; color: #555; }
-    .mark { width: min(260px, 70%); margin: 20px; }
-    .lab { width: 100%; display: block; }
-    .directory { padding: 2% 3%; }
-    .directory h2, .directory h3 { color: #007399; margin: 0; }
-    .columns { display: grid; grid-template-columns: 2fr 1fr; gap: 12px; }
-    .panel { background: #eee; padding: 16px; overflow-wrap: anywhere; }
-    .group { display: flex; align-items: center; gap: 16px; margin-bottom: 12px; }
-    .address { border-top: 5px solid #009dcc; align-self: start; }
-    @media (max-width: 650px) { .columns { grid-template-columns: 1fr; } }
+    body.subpage { background-image: none; }
+    #archive-note { background: #efede4; color: #222; font: 16px/1.5 Georgia, serif; padding: 16px 5%; text-align: center; border-bottom: 1px solid #ccc8bb; }
+    #archive-note a { color: #0033aa; text-decoration: underline; }
+    #snapshot { background: url(ptb-assets/subpage.gif) repeat-x; overflow: auto; }
+    #snapshot * { pointer-events: none; }
+    #snapshot input { opacity: 1; }
+    @media (max-width: 1105px) { #snapshot { background: white; } }
   </style>
 </head>
-<body>
-  <div class="record">
-    <div class="notice">
-      <a href="index.html">« William J. Eckner</a>
-      <h1>Archived PTB staff listing</h1>
-      <p>31 December 2026 · I recreated this English excerpt from the
-        <a href="https://www.ptb.de/cms/ptb/fachabteilungen/abt4/fb-44/ag-443/mitarbeiter.html">PTB staff directory</a>
-        to document my time in working group 4.43. The contact details below may be out of date.</p>
-    </div>
-    <main class="snapshot">
-      <img class="mark" src="images/employment/ptb-mark.png" alt="Physikalisch-Technische Bundesanstalt">
-      <img class="lab" src="images/employment/ptb-lab.jpg" alt="Optical setup in the PTB laboratory">
-      <div class="directory">
-        <p>Department 4 Optics › 4.4 Time and Frequency › 4.43 Optical clocks with stored ions › Employees</p>
-        <div class="columns">
-          <div>
-            <div class="panel group">
-              <img src="images/employment/ptb-group.jpg" width="82" height="82" alt="">
-              <h2>Employees, work group 4.43</h2>
-            </div>
-            <div class="panel">
-              <h3>Scientific staff</h3>
-              <p>Dr. William J. Eckner<br>Tel. +49(0)531-592 4439<br>William.Eckner (at) ptb . de</p>
-            </div>
-          </div>
-          <div class="panel address">
-            <strong>Working group leader</strong><br>Dr. Nils Huntemann
-            <p><strong>Address</strong><br>Physikalisch-Technische Bundesanstalt<br>Bundesallee 100<br>38116 Braunschweig</p>
-          </div>
-        </div>
-      </div>
-    </main>
-    <footer>Source and images © Physikalisch-Technische Bundesanstalt</footer>
+<body class="subpage">
+  <div id="archive-note">
+    <strong>Archived 31 December 2026.</strong> This is a copy of the staff page as it appeared while I worked at PTB.
+    The links and search box below are inactive. <a href="https://www.ptb.de/cms/ptb/fachabteilungen/abt4/fb-44/ag-443/mitarbeiter.html">View the live PTB staff page</a>.
+  </div>
+  <!-- Source: https://www.ptb.de/cms/en/ptb/fachabteilungen/abt4/fb-44/ag-443/staff-of-working-group-443/ -->
+  <div id="snapshot">
+<a class="skip-link"> Skip to main content</a>
+		<div id="wrapper">
+			<header>
+				<div id="homepageheader">
+					<div style="height: 143px">
+						<div class="logo_ptb"> <a><img alt="Logo of the Physikalisch-Technische Bundesanstalt" src="ptb-assets/logo_ptb-en.png" width="338" height="131"></a> </div>
+						 <nav id="metanav"> <h2 class="hidden">Menu<span></span></h2> <ul> <li class="icon"><a><img title="Contrast view" alt="Contrast view" src="ptb-assets/kontrast_grau.png" width="25" height="24"></a></li> <li class="icon"><a><img title="German Sign Language" alt="German Sign Language" src="ptb-assets/gebaerdensprache_grau.png" width="25" height="24"></a></li> <li class="icon"><a><img title="Easy Read" alt="Easy Read" src="ptb-assets/leichte-sprache_grau.png" width="25" height="24"></a></li> <li><a title="Accessibility Statement">Accessibility</a></li> <li><a title="Home">Home</a></li> <li><a title="Deutsch">DE</a></li> <li><a title="How do you find what or who you are looking for?">Contact</a></li> <li><a title="Search contact">Search contact</a></li> <li><a title="Search">Search</a></li> <li class="search"> <form inert> <label id="searchtermlabel" for="searchterm">Search</label> <input disabled type="text" name="tx_kesearch_pi1[sword]" id="searchterm" placeholder="search term"> <input disabled type="image" src="ptb-assets/search.png" alt="go" title="search">
+										<div style="margin-left:-99999px; position:absolute;" aria-hidden="true"> <label for="kesearch_hp_box">Don&#039;t fill this field!</label> <input disabled id="kesearch_hp_box" autocomplete="new-kesearch-hp" type="text" name="tx_kesearch_pi1[__hp]" value=""> </div>
+										 </form> </li> </ul> </nav> <nav id="main"> <h2 class="hidden">PTB Navigation<span></span></h2> <ul> <li><span></span><a>Research &amp;<br/>Development</a>
+									<div class="subcontent"><section class="intro"><h2>Research &amp; Development</h2><p>PTB is among the top names in metrology worldwide. As the National Metrology Institute of Germany, PTB is Germany&#039;s highest authority when it comes to correct and reliable measurements. Research and development work amounts to about two thirds of all of PTB&#039;s activities.</p></section><section class="subnav"><ul> <li><span></span><a>Forschungs-Highlights der PTB</a></li> <li><span></span><a>Innovation Clusters</a><ul> <li><span></span><a>Digitalization</a></li> <li><span></span><a>Energy</a></li> <li><span></span><a>Health</a></li> <li><span></span><a>Quantum Technology</a></li> <li><span></span><a>Systems Metrology</a></li> <li><span></span><a>Environment and Climate</a></li></ul></li> <li><span></span><a>Arbeits- und Forschungsprogramm</a></li> <li><span></span><a>Strategien der PTB</a></li> <li><span></span><a>Institutes at PTB and Clusters of excellence</a><ul></ul></li> <li><span></span><a>Scientific publications and data</a><ul></ul></li> <li><span></span><a>Innovation and Technology Transfer</a><ul> <li><span></span><a>Patent and Technology Offers</a></li> <li><span></span><a>Funding Programmes for SMEs</a></li> <li><span></span><a>Success Stories</a></li> <li><span></span><a>Trade Shows</a></li></ul></li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> </ul></section></div>
+								</li> <li><span></span><a>Metrological Services</a>
+									<div class="subcontent"><section class="intro"><h2>Metrological Services</h2><p>Based on its research and development work, PTB provides a wide range of metrological services. The central task in this context – laid down by law – is to realize and to disseminate the units as accurately as possible. In this way, PTB ensures that uniform measures are used, not only in Germany, but throughout the world.</p></section><section class="subnav"><ul> <li><span></span><a>Calibr. and Measurem. Capabilities of PTB</a></li> <li><span></span><a>Catalog of services</a></li> <li><span></span><a>The forum for calibration services (DKD)</a><ul></ul></li> <li><span></span><a>Quality Management System</a><ul> <li><span></span><a>Self-Declaration on Quality Management</a></li></ul></li> <li><span></span><a>Information from Databases</a><ul></ul></li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li><span></span><a>Legal Metrology and Conf. Assessment</a><ul> <li><span></span><a>Conformity assessments</a></li> <li><span></span><a>Committee of the Conformity Assessment Bodies</a></li> <li><span></span><a>General Assembly on Metrology and Verification</a></li> <li><span></span><a>Rule Determination Committee</a></li></ul></li> <li><span></span><a>Terms and Conditions</a></li> <li><span></span><a>Information on Fees</a></li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> </ul></section></div>
+								</li> <li><span></span><a>International Affairs</a>
+									<div class="subcontent"><section class="intro"><h2>International Affairs</h2><p></p></section><section class="subnav"><ul> <li><span></span><a>Metrology in Europe</a><ul> <li><span></span><a>EURAMET</a></li> <li><span></span><a>European Partnership on Metrology</a></li> <li><span></span><a>WELMEC</a></li> <li><span></span><a>European Accreditation</a></li></ul></li> <li><span></span><a>Metrology worldwide</a><ul> <li><span></span><a>Metre Convention</a></li> <li><span></span><a>OIML</a></li></ul></li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li><span></span><a>International Cooperation</a><ul> <li><span></span><a>Europe, South Caucasus, Central Asia</a></li> <li><span></span><a>Asia</a></li> <li><span></span><a>Latin America and the Caribbean</a></li> <li><span></span><a>Sub-Saharan Africa</a></li> <li><span></span><a>Middle East and North Africa</a></li></ul></li> <li><span></span><a>International Office</a></li> <li><span></span><a>Alumni Network</a><ul></ul></li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> </ul></section></div>
+								</li> <li><span></span><a>Press &amp;<br/>What&#039;s New</a>
+									<div class="subcontent"><section class="intro"><h2>Press &amp; What&#039;s New</h2><p></p></section><section class="subnav"><ul> <li><span></span><a>For journalists</a><ul> <li><span></span><a>News &amp; press releases</a></li> <li><span></span><a>Press photos</a></li></ul></li> <li><span></span><a>Genau! – Der Newsletter</a><ul> <li><span></span><a>Aboformular</a></li></ul></li> <li><span></span><a>Journals &amp; magazines</a><ul> <li><span></span><a>maßstäbe</a></li> <li><span></span><a>Junge Wissenschaft</a></li> <li><span></span><a>PTB News</a></li> <li><span></span><a>PTB-Mitteilungen</a></li> <li><span></span><a>PTB Annual Report</a></li></ul></li> <li><span></span><a>Trade shows/events</a></li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li><span></span><a>Social-Media-Beiträge der PTB</a><ul></ul></li> <li><span></span><a>Brochures</a><ul> <li><span></span><a>Brochures on PTB</a></li> <li><span></span><a>Brochures and journals on the history of the PTR/PTB</a></li> <li><span></span><a>Brochures on the International System of Units (SI)</a></li> <li><span></span><a>Brochures of the International Cooperation</a></li> <li><span></span><a>Brochures about time</a></li></ul></li> <li><span></span><a>SI-Materialien für Schulen und alle anderen Interessierten</a></li> <li><span></span><a>Scientific publications and data</a><ul></ul></li> <li><span></span><a>Invitations to Tender of PTB</a></li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> </ul></section></div>
+								</li> <li><span></span><a>Careers &amp;<br/>About Us</a>
+									<div class="subcontent"><section class="intro"><h2>Careers &amp; About Us</h2><p></p></section><section class="subnav"><ul> <li><span></span><a>Careers</a><ul> <li><span></span><a>Vacancies</a></li> <li><span></span><a>Benefits</a></li> <li><span></span><a>Experienced professionals</a></li> <li><span></span><a>Career starters &amp; doctoral candidates</a></li> <li><span></span><a>Students</a></li> <li><span></span><a>Ausbildung &amp; Duales Studium</a></li> <li><span></span><a>Pupils</a></li></ul></li> <li><span></span><a>About Us</a><ul> <li><span></span><a>Facts about PTB</a></li> <li><span></span><a>The Braunschweig site</a></li> <li><span></span><a>The Berlin Institute introduces itself</a></li> <li><span></span><a>History of PTR and PTB</a></li> <li><span></span><a>Gender Equality Plan</a></li> <li><span></span><a>Nachhaltigkeitsleitbild</a></li></ul></li> <li><span></span><a>Visiting PTB</a><ul></ul></li> <li><span></span><a>Our Philosophy - Our Values</a></li> <li><span></span><a>Strategien der PTB</a></li> <li><span></span><a>PTB Institutional Documents</a></li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> </ul></section></div>
+								</li> <li><span></span><a>Structure &amp;<br/>Divisions</a>
+									<div class="subcontent"><section class="intro"><h2>Structure &amp; Divisions</h2><p></p></section><section class="subnav"><ul> <li><span></span><a>Divisions</a><ul> <li><span></span><a>Div. 1 Mechanics and Acoustics</a></li> <li><span></span><a>Div. 2 Electricity</a></li> <li><span></span><a>Div. 3 Chemical Physics and Explosion Protection</a></li> <li><span></span><a>Div. 4 Optics</a></li> <li><span></span><a>Div. 5 Precision Engineering</a></li> <li><span></span><a>Div. 6 Ionizing Radiation</a></li> <li><span></span><a>Div. 7 Temperature and Synchrotron Radiation</a></li> <li><span></span><a>Div. 8 Medical Physics and Metrological Information Technology</a></li> <li><span></span><a>Div. 9 Quality Infrastructure: Metrology and Digitalization</a></li> <li><span></span><a>Div. Q Cross-sectional Services</a></li> <li><span></span><a>Div. Z Administrative Services</a></li></ul></li> <li><span></span><a>Institutes at PTB and Clusters of excellence</a><ul></ul></li> <li><span></span><a>Innovation Clusters</a></li> <li><span></span><a>Conformity Assessment Body</a></li> <li class="menuespacer">
+													<div class="menuespacer">&nbsp;</div>
+												</li> <li><span></span><a>PTB Management</a><ul> <li><span></span><a>Presidential Board</a></li> <li><span></span><a>Head of the Berlin Institute</a></li> <li><span></span><a>Presidential Staff (PSt)</a></li> <li><span></span><a>Press and Information Office</a></li> <li><span></span><a>Quality Management</a></li> <li><span></span><a>Internal Auditing</a></li> <li><span></span><a>Impartial Counsellors / Ombudspersons for Good Scientific Practice</a></li></ul></li> <li><span></span><a>Board of Trustees</a></li> <li><span></span><a>Scientific Advisory Boards</a><ul></ul></li> <li><span></span><a>Competence Centers</a><ul> <li><span></span><a>Photovoltaik</a></li> <li><span></span><a>Quantum Technology Competence Center (QTZ)</a></li> <li><span></span><a>Wind Energy (CCW)</a></li> <li><span></span><a>AI and Metrology</a></li> <li><span></span><a>Competence Centre VirtMet</a></li></ul></li> <li><span></span><a>Subject Areas in Metrology</a></li></ul></section></div>
+								</li> </ul> </nav> <nav id="gateway"> <h2 class="ltab edge">Gateways<span></span></h2> <ul> <li class="gateway-15131"><a>Science</a></li> <li class="gateway-15132"><a>The Economy</a></li> <li class="gateway-15134"><a>Politics</a></li> <li class="gateway-15135"><a>PTB for the public</a></li> <li class="gateway-15136"><a>Press</a></li> </ul> </nav> </div>
+					<div class="content">
+						<div class="shadow"></div>
+						 <img src="images/employment/ptb-lab.jpg" width="1105" height="262" alt="Optical setup for the experiment on the thorium nuclear clock." title="Optical setup for the experiment on the thorium nuclear clock." > </div>
+					 <nav id="breadcrump"> <p class="hidden">You are here:</p> <ul> <li><a>Home</a></li> <li><a>Structure &amp; Divisions</a></li> <li><a>Divisions</a></li> <li><a>Div. 4 Optics</a></li> <li><a>4.4 Time and Frequency</a></li> <li><a>4.43 Optical Clocks with Trapped Ions</a></li> <li>Staff of Working Group 4.43</li> </ul> </nav> </div>
+				 </header>
+			 <section id="content"> <nav id="subnav"> <h2 class="hidden">Subnavigation</h2> <ul> <li class="active"><a>Divisions</a><ul> <li><a>Div. 1 Mechanics and Acoustics</a></li> <li><a>Div. 2 Electricity</a></li> <li><a>Div. 3 Chemical Physics and Explosion Protection</a></li> <li class="active"><a>Div. 4 Optics</a><ul> <li><a>4.01 Metrology for Functional Nanosystems</a></li> <li><a>4.1 Photometry and Spectroradiometry</a></li> <li><a>4.2 Imaging and Wave Optics</a></li> <li><a>4.3 Quantum Optics and Unit of Length</a></li> <li class="active"><a>4.4 Time and Frequency</a><ul> <li><a>4.41 Unit of Time</a></li> <li><a>4.42 Dissemination of Time</a></li> <li class="active"><a>4.43 Optical Clocks with Trapped Ions</a></li> <li><a>4.44 Laser Nuclear Spectroscopy</a></li> </ul></li> <li><a>4.5 Applied Radiometry</a></li> <li><a>Institutes</a></li> <li><a>Cooperations</a></li> </ul></li> <li><a>Div. 5 Precision Engineering</a></li> <li><a>Div. 6 Ionizing Radiation</a></li> <li><a>Div. 7 Temperature and Synchrotron Radiation</a></li> <li><a>Div. 8 Medical Physics and Metrological Information Technology</a></li> <li><a>Div. 9 Quality Infrastructure: Metrology and Digitalization</a></li> <li><a>Div. Q Cross-sectional Services</a></li> <li><a>Div. Z Administrative Services</a></li> </ul></li> <li><a>Institutes at PTB and Clusters of excellence</a></li> <li><a>Exzellenzcluster QuantumFrontiers</a></li> <li><a>Exzellenzcluster PhoenixD</a></li> <li><a>Innovation Clusters</a></li> <li><a>Conformity Assessment Body</a></li> <li><a>PTB Management</a></li> <li><a>Board of Trustees</a></li> <li><a>Scientific Advisory Boards</a></li> <li><a>Competence Centers</a></li> <li><a>Subject Areas in Metrology</a></li> </ul> </nav> <main id="maincontent">
+					<div class="default-title">
+						<div class="tx-rm-ptboemap"> <article>
+								<div class="textpic teaser-left-nowrap-100">
+									<div class="textpic-imagewrap"> <figure><img src="images/employment/ptb-group.jpg" width="82" height="82" alt="" title="AG 4 43" ></figure> </div>
+									<div class="textpic-text"> <h1> Staff of Working Group 4.43 </h1>
+										<div class="tx-rm-ptboemap-decription"> </div>
+										 </div>
+									 </div>
+								 </article> </div>
+						 </div>
+					 <article id="c3737" class="frame frame-default frame-type-text frame-layout-0"> <a id="c71178"></a> <h4> Scientific Staff&nbsp;</h4> <p>Dr. Nils Huntemann<br>Tel.: +49(0)531-592 4430 <br>E-Mail: <a title="Opens window for sending email">Nils.Huntemann<span>(at)</span>ptb<span>.</span>de</a> </p> <p>Dr. William J. Eckner<br>Tel.: +49(0)531-592 4439<br>E-Mail: <a>William.Eckner<span>(at)</span>ptb<span>.</span>de</a>&nbsp;</p> <p>Mohamed Elshorbagy<br>Tel.: +49(0)531-592 4432<br>E-Mail: <a title="Opens local program for sending email" class="link-mail">Mohamed.Elshorbagy<span>(at)</span>ptb<span>.</span>de</a> </p> <p>Melina Filzinger<br>Tel.: +49(0)531-592 4436<br>E-Mail:<a title="Opens local program for sending email" class="link-mail"> Melina.Filzinger<span>(at)</span>ptb<span>.</span>de</a> &nbsp;</p> <p>Dr. Jian Jiang<br>Tel.: +49(0)531-592 4434<br>E-Mail: <a title="Opens local program for sending email" class="link-mail">Jian.Jiang<span>(at)</span>ptb<span>.</span>de </a>&nbsp;</p> <p>Saaswath Jeyalathaa Karthikeyan<br>Tel.: +49(0)531-592 4435<br>E-Mail:&nbsp;<a title="Opens local program for sending email" class="link-mail">saaswath.jeyalathaa-karthikeyan<span>(at)</span>ptb<span>.</span>de</a> </p> <p>Burghard Lipphardt <br> Tel.: +49(0)531-592 4428 <br> E-Mail: <a> Burghard.Lipphardt<span>(at)</span>ptb<span>.</span>de<br></a> </p> <p>Martin Steinel<br>Tel.: +49(0)531-592 4433<br>E-Mail: <a title="Opens local program for sending email" class="link-mail">Martin.Steinel<span>(at)</span>ptb<span>.</span>de</a> </p> <p>Thilo Schmidt<br>Tel.: +49(0)531-592 4438<br>E-Mail: <a title="Opens local program for sending email" class="link-mail">Thilo.Schmidt<span>(at)</span>ptb<span>.</span>de</a> </p> <p>&nbsp;</p> <p>&nbsp;</p> <p>&nbsp;</p> <p>&nbsp;</p> <p>&nbsp;</p> </article> </main> <aside id="aside"> <h2 class="tab">Contact</h2> <article class="tx-rm-ptbcontact contact frame-default"> <h3> Head of Working Group </h3> <p>Dr. Nils Huntemann</p> <p> Phone: +49 531 592-4430 <br />Email:<br /><a>nils.huntemann<span>(at)</span>ptb<span>.</span>de</a> </p> </article> <article class="tx-rm-ptbcontact contact frame-default"> <h3>Address</h3> <p class="bodytext"> Physikalisch-Technische Bundesanstalt<br/> Bundesallee 100 <br/>38116 Braunschweig </p> </article>
+					<div class="div"><hr/></div>
+					 </aside> </section> <footer> <section class="overview"> <h2 class="tab">Overview</h2> <nav> <ul> </ul> </nav> </section> <section class="partner">
+					<div class="inner">
+						<div class="logos"><a title="To the website of the Federal Ministry for Economic Affairs and Energy (BMWE)"><img id="bmwe" alt="Federal Ministry for Economics Affairs and Energy (Link to homepage)" src="ptb-assets/csm_logo_federal_ministry_for_economics_affairs_and_energy_b60a8f3a5b.png" width="139" height="70"></a><p>The Physikalisch-Technische Bundesanstalt, the National Metrology Institute of Germany, is a scientific and technical higher federal authority falling within the competence of the Federal Ministry for Economic Affairs and Energy.</p></div>
+						 </div>
+					 </section> <nav class="footer">
+					<div class="social-links"><a title="To the PTB LinkedIn channel"><img id="linkedin" alt="LinkedIn Logo" src="ptb-assets/csm_linkedin_logo_weiss_61d0a05457.png" width="30" height="30"></a><a title="To the PTB Instagram channel"><img id="instagram" alt="Instagram Logo" src="ptb-assets/csm_instagram_logo_weiss_468b695864.png" width="31" height="30"></a><a title="To the PTB YouTube channel"><img id="youtube" alt="YouTube Logo" src="ptb-assets/csm_youtube_logo_weiss_6b9b8aea1e.png" width="42" height="30"></a></div>
+					 <span class="copyright">© Physikalisch-Technische Bundesanstalt</span> <ul class="footernav"> <li><a>Imprint</a></li> <li><a>Data Protection</a></li> <li><a>Accessibility</a></li> <li><a>Sitemap</a></li> </ul> </nav> </footer> </div>
   </div>
 </body>
 </html>

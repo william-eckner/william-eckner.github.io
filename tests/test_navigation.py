@@ -78,8 +78,21 @@ class NavigationTests(unittest.TestCase):
             if '_archive' in path.relative_to(ROOT).parts:
                 continue
             href = re.search(r'<link rel="stylesheet" href="([^"]+)"', path.read_text()).group(1)
+            if path == ROOT / 'ptb-archive.html':
+                self.assertEqual(href, 'ptb-assets/directory.css')
+                self.assertTrue((ROOT / href).is_file())
+                continue
             self.assertEqual(href.split('?')[-1], f'v={version}', str(path))
             self.assertEqual((path.parent / href.split('?')[0]).resolve(), ROOT / 'style.css')
+
+    def test_ptb_copy_is_static(self):
+        path = ROOT / 'ptb-archive.html'
+        links = [a['href'] for a in Page(path).links if 'href' in a]
+        self.assertEqual(links, ['https://www.ptb.de/cms/ptb/fachabteilungen/abt4/fb-44/ag-443/mitarbeiter.html'])
+        snapshot = path.read_text().split('<div id="snapshot">')[1]
+        self.assertNotRegex(snapshot, r'<script|href=|action=|<input(?! disabled)')
+        for src in re.findall(r'src="([^"]+)"', snapshot):
+            self.assertTrue((ROOT / src).is_file(), src)
 
     def test_local_links_resolve(self):
         for path in ROOT.rglob('*.html'):
