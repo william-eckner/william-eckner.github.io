@@ -78,8 +78,10 @@ class NavigationTests(unittest.TestCase):
             if '_archive' in path.relative_to(ROOT).parts:
                 continue
             href = re.search(r'<link rel="stylesheet" href="([^"]+)"', path.read_text()).group(1)
-            if path == ROOT / 'ptb-archive.html':
-                self.assertEqual(href, 'ptb-assets/directory.css')
+            archives = {'ptb-archive.html': 'ptb-assets/directory.css',
+                        'ndseg-archive.html': 'ndseg-assets/awardees.css'}
+            if path.name in archives:
+                self.assertEqual(href, archives[path.name])
                 self.assertTrue((ROOT / href).is_file())
                 continue
             self.assertEqual(href.split('?')[-1], f'v={version}', str(path))
