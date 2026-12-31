@@ -6,8 +6,7 @@ from urllib.error import HTTPError
 from urllib.request import urlopen
 
 URL = 'https://www.ptb.de/cms/ptb/fachabteilungen/abt4/fb-44/ag-443/mitarbeiter.html'
-LIVE = (f'My official contact details are available on the <a href="{URL}">PTB website</a> '
-        '(<a href="ptb-archive.html">archived listing</a>).')
+LIVE = f'My official contact details are available on the <a href="{URL}">PTB website</a>.'
 ARCHIVED = 'My <a href="ptb-archive.html">archived PTB staff listing</a> dates from December 2026.'
 
 
